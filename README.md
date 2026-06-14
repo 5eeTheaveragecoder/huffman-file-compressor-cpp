@@ -137,8 +137,6 @@ and you!
 
 ---
 
-## Author
-
 ## About
 
 This project implements Huffman Coding in C++ to compress and decompress text files. It uses frequency analysis, Huffman trees, binary encoding, and file serialization to reduce file size while preserving the original data.
